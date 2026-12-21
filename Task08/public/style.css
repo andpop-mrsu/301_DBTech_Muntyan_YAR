@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    margin: 30px;
+}
+
+h1 {
+    color: #263d52;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+a {
+    display: inline-block;
+    background-color: #3478b7;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 4px;
+}
+
+a:hover {
+    background-color: #245a8c;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    max-width: 500px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+button {
+    background-color: #3478b7;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #245a8c;
+}
+
+.danger {
+    background-color: #c0392b;
+}
+
+.danger:hover {
+    background-color: #992d22;
+}
+
+.error {
+    color: #c0392b;
+    font-weight: bold;
+}
